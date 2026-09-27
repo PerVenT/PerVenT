@@ -3,7 +3,6 @@
 ## Projects:
 
 * [DevOps Intensive Project](https://github.com/PerVenT/devops_intensive_project.git)
-* [DevOps Intensive Hackathon](https://github.com/PerVenT/devops_intensive_hackathon.git)
 
 ## Stack:
 
